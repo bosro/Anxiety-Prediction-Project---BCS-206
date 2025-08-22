@@ -1,0 +1,12 @@
+// Random Forest Model
+digraph {
+	A [label="Input Data"]
+	B [label=Preprocessing]
+	C [label="SMOTE Balancing"]
+	D [label="Random Forest Classifier"]
+	E [label="Output Metrics"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+}

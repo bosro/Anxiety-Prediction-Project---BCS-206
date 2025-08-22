@@ -1,0 +1,12 @@
+// Gradient Boosting Model
+digraph {
+	A [label="Input Data"]
+	B [label=Preprocessing]
+	C [label="SMOTE Balancing"]
+	D [label="Gradient Boosting Classifier"]
+	E [label="Output Metrics"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+}
